@@ -1262,9 +1262,6 @@ p {
   height: 100%;
   object-fit: cover;
 }
-.hero__title {
-  max-width: 600px;
-}
 .hero__content {
   position: relative;
   width: 100%;
