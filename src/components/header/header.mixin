@@ -1,0 +1,17 @@
+mixin header(feedback="")
+	header.header
+		.header__inner.inner
+			.header__row
+				a.header__logo(href="/")
+					img(src="img/logo.webp", alt="LOREMIPSUM.NET")
+				ul.header__menu 
+					li 
+						a(href="/").hover-link.active Бизнес
+					li 
+						a(href="/").hover-link О нас
+					li 
+						a(href="/").hover-link Цены
+					li 
+						a(href="/").hover-link Оформить заказ
+				button(type="button").header__burger
+					span

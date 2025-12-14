@@ -1,0 +1,120 @@
+extends ../../layout/layout
+block title
+	title  Тестовое задание
+block content
+	.hero 
+		.hero__bg
+			img(src="img/hero.webp", alt="")
+		.inner.hero__content
+			h1.hero__title 
+				b Lorem ipsum  
+				| dolor&nbsp;sit<br> amet consectetur  
+				b adipiscing
+			p 
+				b At vero eos et accusamus et iusto odio dignissimos ducimus!
+			ul 
+				li Totam rem aperiam eaque ipsa
+				li Sit voluptatem accusantium doloremque laudantium
+				li Sed ut perspiciatis, unde omnis iste natus error
+			.hero__btns 
+				a(href="/").btn.hover-link.btn_bg-blue заказать
+				a(href="/").btn.hover-link.btn_bg-white подробнее
+	.checkout
+		.checkout__bg 
+			img(src="img/catalog-bg.webp", alt="")
+		.checkout__content
+			h2.checkout__title Оформление 
+				b Заказа
+			.checkout__description 
+				p Перед заполнением формы ознакомьтесь с нашей схемой работы!
+			.checkout__steps 
+				.checkout__step
+					.checkout__step-icon-wrap
+						+sprite('search')
+					.checkout__step-text 
+						p Lorem ipsum dolor sit&nbsp;amet
+				.checkout__steps-dotteds
+					span
+					span
+					span
+					span
+					span
+				.checkout__step
+					.checkout__step-icon-wrap
+						+sprite('percent')
+					.checkout__step-text 
+						p Сonsecteturadipiscing elit
+				.checkout__steps-dotteds
+					span
+					span
+					span
+					span
+					span
+				.checkout__step
+					.checkout__step-icon-wrap
+						+sprite('file')
+					.checkout__step-text 
+						p Sed do eiusmod tempor
+				.checkout__steps-dotteds
+					span
+					span
+					span
+					span
+					span
+				.checkout__step
+					.checkout__step-icon-wrap
+						+sprite('message')
+					.checkout__step-text 
+						p Esse cillum dolore eu&nbsp;fugiat
+				.checkout__steps-dotteds
+					span
+					span
+					span
+					span
+					span
+				.checkout__step
+					.checkout__step-icon-wrap
+						+sprite('money')
+					.checkout__step-text 
+						p Excepteur sint occaecat cupidatat non proident
+			form.checkout__form(action="GET" method="json/json.json")
+				.checkout__form-grid 
+					.select 
+						select(placeholder="Выберите тип системы" name="type")
+							option(value="1") Sed ut perspiciatis
+							option(value="2") Nemo enim ipsam
+							option(value="3") Et harum quidem
+							option(value="4") Temporibus autem
+							option(value="5") Itaque earum rerum
+							option(value="6") Sed ut perspiciatis
+							option(value="7") Nemo enim ipsam
+							option(value="8") Et harum quidem
+							option(value="9") Temporibus autem
+							option(value="10") Itaque earum rerum
+							option(value="11") Sed ut perspiciatis
+							option(value="12") Nemo enim ipsam
+							option(value="13") Et harum quidem
+							option(value="14") Temporibus autem
+							option(value="15") Itaque earum rerum
+							option(value="16") Sed ut perspiciatis
+							option(value="17") Nemo enim ipsam
+							option(value="18") Et harum quidem
+							option(value="19") Temporibus autem
+							option(value="20") Itaque earum rerum
+					label.input
+						input(type="text" placeholder="Ваш e-mail" name="email" required)
+					label.input
+						input(type="text" placeholder="Вашe имя" name="name" required)
+					label.range(data-col="2/3")
+						.range__head 
+							.range__title Sed ut perspiciatis, unde omnis iste natus
+							.range__procent 75 %
+						input(type="range" value="75" max="100" name="range").range__range
+					label.file
+						input.file__input(type="file"  name="file" accept=".pdf,.doc,.docx,.txt,.jpg,.jpeg,.png"  data-max-size="5242880")
+						.file__front 
+							+sprite('file-form')
+							span.file__filename ПРИКРЕПИТЬ ФАЙЛ
+						.file__error
+				.checkout__btn-wrap 
+					button(type="submit").btn.hover-link.btn_bg-blue  Отправить

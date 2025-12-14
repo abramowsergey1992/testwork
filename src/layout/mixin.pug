@@ -1,0 +1,51 @@
+mixin footer(feedback="")
+	footer.footer
+		.inner.footer__row 
+			.footer__copyright  © 2018 «LoremIpsum.net» Все права защищены.
+			.footer__divider
+			ul.footer__wallet-list 
+				li.footer__wallet
+					a(href="/").hover-link 
+						+sprite('qiwi')
+						span Qiwi wallet
+				li.footer__wallet
+					a(href="/").hover-link
+						+sprite('yandex-money')
+						span Yandex Money
+				li.footer__wallet
+					a(href="/").hover-link
+						+sprite('web-money')
+						span Web Money
+					
+		
+			.footer__divider
+			ul.footer__links
+				li 
+					a.hover-link(href="mailto:info@ipsum228.com")
+						+sprite('email')
+						span info@ipsum228.com
+				li 
+					a.hover-link(href="mailto:info@ipsum228.com")
+						+sprite('vk')
+						span Мы вконтакте
+mixin header(feedback="")
+	header.header
+		.header__inner.inner
+			.header__row
+				a.header__logo(href="/")
+					img(src="img/logo.webp", alt="LOREMIPSUM.NET")
+				ul.header__menu 
+					li 
+						a(href="/").hover-link.active Бизнес
+					li 
+						a(href="/").hover-link О нас
+					li 
+						a(href="/").hover-link Цены
+					li 
+						a(href="/").hover-link Оформить заказ
+				button(type="button").header__burger
+					span
+
+mixin sprite(name)
+	svg(class="icon icon-" + name)&attributes(attributes)
+		use(xlink:href="sprite.svg#" + name)

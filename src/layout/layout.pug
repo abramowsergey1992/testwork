@@ -1,0 +1,27 @@
+include mixin
+
+doctype html
+html(lang="ru")#html
+	block head
+		head
+			meta(charset="utf-8")
+			block title
+			meta(content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport")
+			meta(content="ie=edge" http-equiv="x-ua-compatible")
+			link(rel="stylesheet" href="dist/vendor.css")
+			link(rel="stylesheet" href="dist/style.css")
+		
+			
+	
+			
+	body#body
+			//- include ../components/preloader/preloader
+			include ../components/header/header
+			include ../components/menu/menu
+			.page
+				.inner
+					block content
+					include ../components/footer/footer
+
+			script(src='dist/vendor.js')
+			script(src='dist/main.js')

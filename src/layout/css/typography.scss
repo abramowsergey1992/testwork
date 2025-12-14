@@ -1,0 +1,29 @@
+h1,.h1{
+	font-family: var(--font-family);
+	font-weight: 700;
+	font-size: u(48);
+	margin-bottom: u(90);
+	text-transform: uppercase;    
+	line-height: 116%;
+    letter-spacing: 0.011em;
+	b{
+		color: var(--contrast);
+		font-weight: 700;
+	}
+	@include mobile{
+		font-size: u(38);
+		margin-bottom: u(30);
+	}
+}
+h2,.h2{
+	font-family: var(--font-family);
+	font-weight: 600;
+	font-size: u(36);
+	text-transform: uppercase;
+	color: #fff;
+	b{
+		color: var(--contrast);
+		font-weight: 600;
+	}
+}
+p{    letter-spacing: 0.05em;}

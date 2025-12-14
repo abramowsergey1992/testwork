@@ -1,0 +1,122 @@
+ @keyframes bounce {
+            0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-5px); 
+	}
+}
+.header{
+	position: fixed;
+	left: 0;
+	top: 0;
+	background: rgba(16, 16, 29, 0.9);
+	width: 100vw;
+	padding-top: u(39);
+	padding-bottom: u(39);
+	z-index: 100;
+	 transition: top 0.4s;
+	 color: #fff;
+
+	 &._scroll{
+		top: u(-100);
+		&._view{
+			top: 0;
+		}
+	 }
+	 &__row{
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+	 }
+
+	 &__logo{
+		margin-right: auto;
+		&:hover{
+			img{animation: bounce 0.5s ease;} 
+		}
+		img{
+			max-width: u(247);
+		}
+	 }
+	 
+	 &__menu{
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: u(60);
+		
+		@include tablet{
+			display:none
+		}
+		li{
+			&:hover{
+				a{animation: bounce 0.5s ease;} 
+			}
+		}
+		a{
+			font-family: var(--font-family);
+			font-weight: 600;
+			text-decoration: none;
+			font-size: u(13);
+			text-transform: uppercase;
+			color: #fff;
+			transition: color 0.2s;
+			&.active,
+			&:hover{
+				color: var(--contrast);
+			}
+		}
+	}
+	&__burger{
+		background: transparent;
+		border:  0 solid;
+		width: u(30);
+		height: u(30);
+		padding: 0;
+		position: relative;
+		display: none;
+		@include tablet{
+			display:block
+		}
+		&::before{
+			top: 0%;
+			._open-menu  &{
+				top: 50%;
+				transform: translateY(-50%) rotate(-45deg);
+			}
+		}
+		&::after{
+			top: calc(100% - 2px);
+			
+			._open-menu &{
+				top: 50%;
+				transform: translateY(-50%) rotate(45deg);
+			}
+		}
+		&::before,
+		&::after{
+			transition: top 0.3s, transform 0.3s;
+			display: block;
+			content: '';
+		}
+		span{
+			transition: width 0.3s;
+			top: 50%;
+			transform: translateY(-50%);
+			._open-menu  &{
+				width: 0;
+			}
+		}
+		&::before,
+		&::after,
+		span{
+			left: 0;
+			position: absolute;
+			width: 100%;
+			height:2px;
+			background: #fff;
+		}
+		
+	}
+}
